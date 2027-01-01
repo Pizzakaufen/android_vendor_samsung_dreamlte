@@ -1,0 +1,6 @@
+proprietary/
+*.apk
+*.so
+*.bin
+*.blob
+*.hcd
